@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "498660987682",
+    "project_id": "attendance-af531",
+    "storage_bucket": "attendance-af531.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:498660987682:android:68aa8d1410ea9c42e2cb7b",
+        "android_client_info": {
+          "package_name": "com.example.face_attend"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "498660987682-lbon901caoftj73n0ugc9equ82mrb18t.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.face_attend",
+            "certificate_hash": "1d48d43a1138fc7c787c752abbf2a7e5cffdf389"
+          }
+        },
+        {
+          "client_id": "498660987682-dfjn5jf5mt97peug8p411f4pmlqdn5o1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8NUHFYn7fDWx6s6uyeykLEh9ZPGNpAeo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "498660987682-dfjn5jf5mt97peug8p411f4pmlqdn5o1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

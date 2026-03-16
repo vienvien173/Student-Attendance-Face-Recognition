@@ -1,0 +1,14 @@
+
+deepface
+tensorflow
+flask
+numpy
+pandas
+fastapi
+uvicorn
+sqlalchemy
+psycopg2
+face_recognition
+opencv-python
+pydantic
+Pillow
